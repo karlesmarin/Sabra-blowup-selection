@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+sympy>=1.12
+matplotlib>=3.7
+# Figures are rendered with SageMath (optional): https://www.sagemath.org/
+#   e.g. docker run --rm -v "$PWD":/work sagemath/sagemath sage /work/src/figures_sage.py
